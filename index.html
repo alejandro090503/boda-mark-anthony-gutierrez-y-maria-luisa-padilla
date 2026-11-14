@@ -775,6 +775,13 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
 .ad-txt strong{font-weight:700;color:#7a3f48}
 .ad-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:18px;line-height:1.6;color:#4a3a3e;margin-top:12px}
 @media(prefers-reduced-motion:reduce){.ad-card,.ad-medal{animation:none}}
+/* ── Cambios cliente 14 nov ── */
+/* nombres de la intro: mismo tamaño, mismo color, sin halo distinto */
+.intro-card .intro-names{font-size:clamp(28px,7.6vw,40px)!important;white-space:nowrap;filter:none!important;font-weight:700!important;
+  background-image:linear-gradient(135deg,#5a2a33 0%,#8a4a55 30%,#b76e79 50%,#8a4a55 70%,#5a2a33 100%)!important;-webkit-text-stroke:.6px #7a3f48}
+/* versículos más oscuros (no negros) */
+.invite-verse,.invite-verse p{color:#5a2a33!important;opacity:1!important;font-weight:500!important}
+.invite-verse-rut{color:#6e3640!important}
 </style>
 </head>
 <body>
@@ -831,12 +838,12 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
     <span class="intro-corner ic-br"><svg viewBox="0 0 90 90" fill="none" aria-hidden="true"><path d="M7 7 C26 19 41 29 57 30" stroke="#c98a93" stroke-width="1" opacity=".5"/><path d="M7 7 C19 26 29 41 30 57" stroke="#c98a93" stroke-width="1" opacity=".5"/><path d="M30 21 q9 -7 18 -3 q-7 8 -18 3Z" fill="#c98a93" opacity=".24"/><path d="M45 26 q9 -6 17 -1 q-8 8 -17 1Z" fill="#c98a93" opacity=".2"/><path d="M21 30 q-7 9 -3 18 q8 -7 3 -18Z" fill="#c98a93" opacity=".24"/><path d="M26 45 q-6 9 -1 17 q8 -8 1 -17Z" fill="#c98a93" opacity=".2"/><g transform="translate(12,12)" stroke="#c98a93" stroke-width="1" opacity=".62" fill="none"><ellipse cx="0" cy="-7.5" rx="3" ry="6.5"/><ellipse cx="0" cy="-7.5" rx="3" ry="6.5" transform="rotate(72)"/><ellipse cx="0" cy="-7.5" rx="3" ry="6.5" transform="rotate(144)"/><ellipse cx="0" cy="-7.5" rx="3" ry="6.5" transform="rotate(216)"/><ellipse cx="0" cy="-7.5" rx="3" ry="6.5" transform="rotate(288)"/><circle cx="0" cy="0" r="2" fill="#c98a93"/></g></svg></span>
     <img class="intro-logo stagger-child" src="logo-ml.png" alt="Monograma M&amp;L" width="200" height="246">
     <span class="eyebrow stagger-child">Con la bendición de Dios<br>y de nuestros padres</span>
-    <h1 class="heading intro-names stagger-child">Maria Luisa Padilla</h1>
+    <p class="heading intro-names stagger-child">Maria Luisa Padilla</p>
     <span class="intro-amp stagger-child">&amp;</span>
     <p class="heading intro-names stagger-child">Mark Anthony Gutierrez</p>
     <span class="eyebrow stagger-child" style="margin-top:22px;font-size:12.5px;letter-spacing:.2em">Tenemos el honor de invitarles<br>a celebrar nuestra unión en matrimonio</span>
     <div class="orn bot stagger-child" style="margin-top:18px"><div class="orn-line"></div><div class="orn-diamond-sm"></div><div class="orn-diamond"></div><div class="orn-diamond-sm"></div><div class="orn-line"></div></div>
-    <p class="stagger-child" style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);line-height:1.7;margin-top:16px">Sábado 24 de Abril de 2027</p>
+    <p class="stagger-child" style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(20px,5.6vw,23px);letter-spacing:.14em;text-transform:uppercase;color:#7a3f48;line-height:1.7;margin-top:16px">Sábado 24 de Abril de 2027</p>
     <div class="invite-verse stagger-child">
       <p class="invite-verse-rut">A dónde tú vayas, iré yo.<br>Dónde tú vivas, viviré yo.<br>Tu pueblo será mi pueblo<br>y tu Dios será mi Dios.</p>
     </div>
@@ -914,12 +921,6 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
           <span class="fam-name" style="font-size:24px">Stephanie E.<br>Frasquillo Gtz.</span>
           <div class="fam-and"><div class="fam-and-line"></div><span class="fam-and-txt">y</span><div class="fam-and-line"></div></div>
           <span class="fam-name" style="font-size:24px">Brenda L.<br>Gallardo Sanchez</span>
-      </div>
-        <div class="pad-slide">
-          <span class="italiana" style="display:block;font-size:12px;letter-spacing:.22em;color:var(--gold);margin-bottom:8px">Ramos</span>
-          <span class="fam-name" style="font-size:24px">Mariana E.<br>Gutirrez Bernal</span>
-          <div class="fam-and"><div class="fam-and-line"></div><span class="fam-and-txt">y</span><div class="fam-and-line"></div></div>
-          <span class="fam-name" style="font-size:24px">Charlize<br>Santos Gutierrez</span>
       </div>
       </div>
     </div>
@@ -1124,20 +1125,6 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
         if(new Date() < abre) box.classList.add('bloqueado');
       })();
     </script>
-  </section>
-
-  <!-- HOTELES -->
-  <section class="sec rv" style="text-align:center;background:var(--soft)" data-top="#fdfcfa" data-bot="#fdfcfa">
-    <span class="eyebrow">Hospedaje Sugerido</span>
-    <h2 class="heading-sm">Dónde Hospedarte</h2>
-    <div class="orn" style="margin-top:16px"><div class="orn-line"></div><div class="orn-diamond-sm"></div><div class="orn-diamond"></div><div class="orn-diamond-sm"></div><div class="orn-line"></div></div>
-    <div class="hotel-grid">
-      <div class="hotel-card rv" style="padding:28px 22px">
-        <span class="hotel-cat" style="margin-top:0">Hospedaje Sugerido</span>
-        <div class="hotel-name" style="margin-top:6px">Por confirmar</div>
-        <p class="loc-txt" style="opacity:.9;margin:0 18px 22px;font-size:16px;line-height:1.65">Muy pronto compartiremos aquí las opciones de hospedaje en Tijuana para nuestros invitados.</p>
-      </div>
-    </div>
   </section>
 
   <!-- SOLO ADULTOS -->
