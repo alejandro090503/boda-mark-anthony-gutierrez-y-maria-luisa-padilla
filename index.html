@@ -6,7 +6,6 @@
 <title>Maria Luisa &amp; Mark Anthony · 24·IV·MMXXVII</title>
 <meta name="description" content="Nos casamos y queremos que estés ahí. Tijuana, B.C. — 24 de Abril de 2027">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://boda-mark-anthony-gutierrez-y-maria-luisa-padilla.vercel.app/">
 <meta property="og:title" content="Maria Luisa &amp; Mark Anthony · XXIV · IV · MMXXVII">
 <meta property="og:description" content="Nos casamos y queremos que estés ahí. Tijuana, B.C. — 24 de Abril de 2027">
 <meta property="og:image" content="https://boda-mark-anthony-gutierrez-y-maria-luisa-padilla.vercel.app/og-image.jpg?v=2">
@@ -782,6 +781,48 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
 /* versículos más oscuros (no negros) */
 .invite-verse,.invite-verse p{color:#5a2a33!important;opacity:1!important;font-weight:500!important}
 .invite-verse-rut{color:#6e3640!important}
+
+/* ── Celestial: mensaje + códigos QR de acceso ── */
+.cel-msg{margin:16px 0 4px;text-align:left}
+.cel-msg label{display:block;font-family:'Cinzel',serif;font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:#9a5560;margin-bottom:8px}
+.cel-msg label small{letter-spacing:.04em;text-transform:none;font-weight:500;opacity:.8}
+.cel-msg textarea{width:100%;min-height:92px;resize:vertical;padding:12px 14px;border-radius:12px;border:1.5px solid rgba(154,85,96,.35);background:#fff;color:#3a2a2e;font-family:'Cormorant Garamond',serif;font-size:17px;line-height:1.45;outline:none;box-sizing:border-box}
+.cel-msg textarea::placeholder{color:rgba(58,42,46,.5)}
+.mqr{margin:22px auto 0;max-width:400px;text-align:center}
+.mqr-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#6e3640;margin:0 0 4px}
+.mqr-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;line-height:1.5;color:#3a2a2e;margin:0 auto 14px;max-width:320px}
+.mqr-carousel{position:relative;max-width:340px;margin:0 auto}
+.mqr-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px 11%}
+.mqr-track::-webkit-scrollbar{display:none}
+.mqr-card{flex:0 0 78%;scroll-snap-align:center;background:#fff;border:1.5px solid rgba(154,85,96,.45);border-radius:14px;padding:16px 12px 14px;box-shadow:0 8px 24px rgba(0,0,0,.18);transform:scale(.92);opacity:.55;transition:transform .35s,opacity .35s;box-sizing:border-box}
+.mqr-card.is-active{transform:none;opacity:1}
+.mqr-img{display:block;width:150px;height:150px;margin:0 auto;border-radius:6px}
+.mqr-name{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;line-height:1.25;color:#1d1d1d;margin:10px 0 0;overflow-wrap:anywhere}
+.mqr-mesa{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#9a5560;margin:6px 0 0}
+.mqr-code{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#9a5560;margin:9px 0 0}
+.mqr-code span{display:block;margin-top:3px;font-family:'Courier New',monospace;font-size:14px;letter-spacing:1.5px;text-transform:none;color:#1d1d1d}
+.mqr-dl{display:inline-block;margin-top:10px;padding:8px 20px;border:1.5px solid rgba(154,85,96,.45);border-radius:20px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#9a5560;text-decoration:none}
+.mqr-nav{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid rgba(154,85,96,.45);background:#fff;color:#9a5560;font-size:18px;line-height:1;cursor:pointer}
+.mqr-nav--prev{left:-6px}.mqr-nav--next{right:-6px}
+.mqr-nav:disabled{opacity:0;pointer-events:none}
+.mqr-foot{margin-top:12px}
+.mqr-dots{display:flex;justify-content:center;gap:7px}
+.mqr-dots button{width:7px;height:7px;padding:0;border:0;border-radius:4px;background:rgba(154,85,96,.3);cursor:pointer;transition:width .3s,background .3s}
+.mqr-dots button.is-active{width:20px;background:#9a5560}
+.mqr-count{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#3a2a2e;margin:9px 0 0}
+.mqr-carousel.is-single .mqr-nav,.mqr-foot.is-single{display:none}
+.mqr-carousel.is-single .mqr-card{flex-basis:84%;transform:none;opacity:1}
+
+/* ── Contador de pases (Celestial) ── */
+.rv2-cont{margin:16px auto 4px;text-align:center}
+.rv2-cont-nota{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:19px;line-height:1.45;color:#3a2a2e;margin:0 0 10px}
+.rv2-cont-row{display:inline-flex;align-items:center;gap:16px}
+.rv2-cont-btn{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(154,85,96,.4);background:#fff;font-size:24px;line-height:1;color:#9a5560;cursor:pointer;touch-action:manipulation}
+.rv2-cont-btn:disabled{opacity:.35;cursor:not-allowed}
+.rv2-cont-num{font-family:'Cinzel',serif;font-weight:600;font-size:38px;min-width:44px;color:#9a5560}
+.rv2-cont-pie{font-size:15px;color:#9a5560;margin:6px 0 0}
+.rv2-sec .rsvp-name-input.falta{border-color:#8a2e3a;box-shadow:0 0 0 3px rgba(138,46,58,.15)}
+.cel-msg{margin:18px 0 4px}
 </style>
 </head>
 <body>
@@ -1105,7 +1146,7 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
       </svg>
     </div>
     <p class="gift-msg rv" style="margin-top:4px;max-width:320px">Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.</p>
-    <!-- Álbum de Elysium: el QR abre /album → panel-invitados.vercel.app/subir/mark-anthony-gutierrez-y-maria-luisa-padilla -->
+    <!-- Álbum de Elysium: el QR abre /album → panel-invitados-qr.vercel.app/subir/mark-anthony-gutierrez-y-maria-luisa-padilla (panel Celestial) -->
     <div class="qr-premium album-qr rv" data-fecha="2027-04-24">
       <div class="qr-outer">
         <div class="qr-c tl"></div><div class="qr-c tr"></div><div class="qr-c bl"></div><div class="qr-c br"></div>
@@ -1167,7 +1208,17 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
         <button class="rv2-toggle-btn" id="rv2Yes" type="button">¡Con mucho gusto!</button>
         <button class="rv2-toggle-btn" id="rv2No" type="button">No podré asistir</button>
       </div>
+      <div class="rv2-cont" id="rv2Cont" style="display:none">
+        <p class="rv2-cont-nota" id="rv2ContNota"></p>
+        <div class="rv2-cont-row" id="rv2ContRow">
+          <button class="rv2-cont-btn" id="rv2Menos" type="button" aria-label="Un pase menos">−</button>
+          <span class="rv2-cont-num" id="rv2Usar" aria-live="polite">1</span>
+          <button class="rv2-cont-btn" id="rv2Mas" type="button" aria-label="Un pase más">+</button>
+        </div>
+        <p class="rv2-cont-pie" id="rv2ContPie"></p>
+      </div>
       <div class="rv2-fields" id="rv2Fields" style="display:none"></div>
+      <div class="cel-msg" id="celMsgWrap"><label for="celMensaje">Mensaje para los novios <small>(opcional)</small></label><textarea id="celMensaje" maxlength="1000" placeholder="Escríbeles unas palabras…"></textarea></div>
       <button class="rv2-btn" id="rv2Btn" type="button"><span id="rv2BtnText">Confirmar asistencia</span></button>
     </div>
     <div class="rv2-gracias" id="rv2Gracias" style="display:none">
@@ -1175,6 +1226,16 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
       <p class="rv2-gracias-title" id="rv2GTitle"></p>
       <p class="rv2-gracias-sub" id="rv2GSub"></p>
       <button class="rv2-editar" id="rv2Editar" type="button">Modificar mi respuesta</button>
+      <div class="mqr" id="mqrSec" style="display:none">
+        <p class="mqr-title">Tus códigos de acceso</p>
+        <p class="mqr-hint" id="mqrHint"></p>
+        <div class="mqr-carousel" id="mqrCarousel">
+          <button class="mqr-nav mqr-nav--prev" id="mqrPrev" type="button" aria-label="Anterior">&lsaquo;</button>
+          <div class="mqr-track" id="mqrTrack"></div>
+          <button class="mqr-nav mqr-nav--next" id="mqrNext" type="button" aria-label="Siguiente">&rsaquo;</button>
+        </div>
+        <div class="mqr-foot" id="mqrFoot"><div class="mqr-dots" id="mqrDots"></div><p class="mqr-count" id="mqrCount"></p></div>
+      </div>
     </div>
     <p class="rv2-fb" id="rv2Fb" role="status" aria-live="polite"></p>
   </section>
@@ -1223,6 +1284,70 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+<script>
+/* ── Celestial: códigos QR de acceso (el panel los entrega cuando se generan) ── */
+window.CelQR=(function(){
+  var LIB='https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js';
+  var sec=document.getElementById('mqrSec'),track=document.getElementById('mqrTrack'),dots=document.getElementById('mqrDots');
+  if(!sec)return{pintar:function(){},ocultar:function(){}};
+  var cards=[],idx=0,gen=0;
+  function lib(cb){
+    if(window.QRCode)return cb();
+    var sc=document.getElementById('qrcode-lib');
+    if(!sc){sc=document.createElement('script');sc.id='qrcode-lib';sc.src=LIB;document.head.appendChild(sc);}
+    sc.addEventListener('load',function(){if(window.QRCode)cb();});
+  }
+  function irA(i,suave){var c=cards[i];if(!c)return;track.scrollTo({left:c.offsetLeft-(track.clientWidth-c.clientWidth)/2,behavior:suave===false?'auto':'smooth'});}
+  function marcar(){
+    if(!cards.length)return;
+    var centro=track.scrollLeft+track.clientWidth/2,mejor=0,dist=Infinity;
+    cards.forEach(function(c,i){var d=Math.abs(c.offsetLeft+c.clientWidth/2-centro);if(d<dist){dist=d;mejor=i;}});
+    idx=mejor;
+    cards.forEach(function(c,i){c.classList.toggle('is-active',i===mejor);});
+    Array.prototype.forEach.call(dots.children,function(d,k){d.classList.toggle('is-active',k===mejor);});
+    document.getElementById('mqrCount').textContent='Pase '+(mejor+1)+' de '+cards.length;
+    document.getElementById('mqrPrev').disabled=mejor===0;
+    document.getElementById('mqrNext').disabled=mejor===cards.length-1;
+  }
+  var raf=0;
+  track.addEventListener('scroll',function(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;marcar();});},{passive:true});
+  document.getElementById('mqrPrev').addEventListener('click',function(){irA(Math.max(0,idx-1));});
+  document.getElementById('mqrNext').addEventListener('click',function(){irA(Math.min(cards.length-1,idx+1));});
+  function ocultar(){gen++;sec.style.display='none';}
+  function pintar(qrs,pendientes){
+    var g=++gen,hint=document.getElementById('mqrHint'),car=document.getElementById('mqrCarousel'),foot=document.getElementById('mqrFoot');
+    track.innerHTML='';dots.innerHTML='';cards=[];
+    if(!qrs||!qrs.length){
+      if(!pendientes){sec.style.display='none';return;}
+      hint.textContent='Tus códigos de acceso aparecerán aquí cuando se acerque el evento. Vuelve a abrir tu invitación unos días antes.';
+      car.style.display='none';foot.style.display='none';sec.style.display='block';return;
+    }
+    hint.textContent=qrs.length===1?'Presenta este código en la entrada.':'Presenta un código por persona en la entrada.';
+    car.style.display='';foot.style.display='';sec.style.display='block';
+    var single=qrs.length<2;car.classList.toggle('is-single',single);foot.classList.toggle('is-single',single);
+    lib(function(){
+      if(g!==gen)return;
+      track.innerHTML='';dots.innerHTML='';cards=[];
+      qrs.forEach(function(q,i){
+        var card=document.createElement('div');card.className='mqr-card';
+        var img=document.createElement('img');img.className='mqr-img';img.alt='Código QR de '+String(q.nombre_persona||'').split(' — ')[0];img.width=150;img.height=150;card.appendChild(img);
+        var nm=document.createElement('p');nm.className='mqr-name';nm.textContent=String(q.nombre_persona||'').split(' — ')[0];card.appendChild(nm);
+        if(q.mesa){var me=document.createElement('p');me.className='mqr-mesa';me.textContent='Mesa '+q.mesa;card.appendChild(me);}
+        var cod=document.createElement('p');cod.className='mqr-code';cod.textContent='Código de respaldo';
+        var sp=document.createElement('span');sp.textContent=q.codigo;cod.appendChild(sp);card.appendChild(cod);
+        var dl=document.createElement('a');dl.className='mqr-dl';dl.textContent='Descargar';dl.download='Pase Boda Maria Luisa y Mark Anthony - '+String(q.nombre_persona||'').split(' — ')[0]+'.png';card.appendChild(dl);
+        window.QRCode.toDataURL(q.codigo,{width:480,margin:2,errorCorrectionLevel:'M',color:{dark:'#6e3640',light:'#FFFFFF'}},function(err,url){if(err)return;img.src=url;dl.href=url;});
+        card.addEventListener('click',function(e){if(i!==idx&&e.target!==dl)irA(i);});
+        track.appendChild(card);cards.push(card);
+        var dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',(i+1)+'');
+        dot.addEventListener('click',function(){irA(i);});dots.appendChild(dot);
+      });
+      idx=0;requestAnimationFrame(function(){irA(0,false);marcar();});
+    });
+  }
+  return{pintar:pintar,ocultar:ocultar};
+})();
+</script>
 <script>
 history.scrollRestoration='manual';window.scrollTo(0,0);
 window.addEventListener('load',()=>window.scrollTo(0,0));
@@ -1420,7 +1545,7 @@ function initMain(){
 
   /* ── RSVP (panel-invitados API + ?para=&pases=) ── */
   (function initRsvp(){
-    var PANEL_API = 'https://panel-invitados.vercel.app/api/confirmar';
+    var PANEL_API = 'https://panel-invitados-qr.vercel.app/api/confirmar';
     var RSVP_URL  = 'https://boda-mark-anthony-gutierrez-y-maria-luisa-padilla.vercel.app';
     var DEADLINE  = new Date(2027, 0, 29, 23, 59, 59, 999); /* 29 ene 2027 */
     var frozen    = Date.now() > DEADLINE.getTime();
@@ -1778,136 +1903,159 @@ function initCarousel3D(){
   }
 }
 
-/* ── RSVP v2 · Panel de Invitados (X pases + menores) ── */
+/* ── RSVP · panel Celestial · X pases (contador estándar) ── */
 function initRsvp2(){
-  var API = 'https://panel-invitados.vercel.app/api/confirmar';
-  var URL_BODA = 'https://boda-mark-anthony-gutierrez-y-maria-luisa-padilla.vercel.app';
-  var DEADLINE = new Date('2027-01-29T23:59:59-08:00');
-  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var $ = function(id){ return document.getElementById(id); };
-  if (!$('rv2Bandeja')) return;
-
-  var qs = new URLSearchParams(location.search);
-  var para = (qs.get('para') || '').trim();
-  var clamp = function(v, lo, hi, d){ var n = parseInt(v, 10); if (isNaN(n)) n = d; return Math.max(lo, Math.min(hi, n)); };
-  var pases = clamp(qs.get('pases'), 1, 20, 1);
-  var menores = clamp(qs.get('menores'), 0, 20, 0);
-  var frozen = new Date() > DEADLINE;
-  var estado = null, savedNames = [];
-
-  var hi = $('rv2Hi'), note = $('rv2Note'), num = $('rv2PasesNum');
-  var mBox = $('rv2MenoresBox'), mNum = $('rv2MenoresNum');
-  var fields = $('rv2Fields'), btn = $('rv2Btn'), btnText = $('rv2BtnText');
-  var yes = $('rv2Yes'), no = $('rv2No'), fb = $('rv2Fb');
-  var bandeja = $('rv2Bandeja'), gracias = $('rv2Gracias');
-  var gTitle = $('rv2GTitle'), gSub = $('rv2GSub'), editar = $('rv2Editar');
-
-  if (para){ hi.textContent = para; hi.style.display = ''; }
-  num.textContent = pases;
-  if (menores > 0){ mNum.textContent = menores; mBox.style.display = ''; }
-  var total = pases + menores;
-  note.textContent = total === 1 ? 'Hemos reservado un lugar para ti.' : 'Hemos reservado ' + total + ' lugares en tu honor.';
-
-  function setFb(t, c){ fb.textContent = t; fb.className = 'rv2-fb' + (c ? ' ' + c : ''); }
-  function campo(label, ph, val){
-    var d = document.createElement('div'); d.className = 'rv2-field';
-    var l = document.createElement('label'); l.textContent = label;
-    var i = document.createElement('input'); i.type = 'text'; i.className = 'rsvp-name-input';
-    i.autocomplete = 'name'; i.placeholder = ph; if (val) i.value = val;
-    d.appendChild(l); d.appendChild(i);
-    return d;
+  var API='https://panel-invitados-qr.vercel.app/api/confirmar';
+  var URL_BODA='https://boda-mark-anthony-gutierrez-y-maria-luisa-padilla.vercel.app';
+  /* Respaldo (29 ene 2027, hora de Tijuana): la fecha real la manda el panel y la sigue si la amplían */
+  var DEADLINE=new Date('2027-01-29T23:59:59-08:00');
+  var frozen=Date.now()>DEADLINE.getTime(), cerrada=false;
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var qs=new URLSearchParams(location.search);
+  function decodeInvite(tok){try{var b=tok.replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';var bin=atob(b),by=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)by[i]=bin.charCodeAt(i);var p=new TextDecoder().decode(by).split('|');return {para:(p[0]||'').trim(),pases:parseInt(p[1],10)||1,menores:parseInt(p[2],10)||0}}catch(e){return null}}
+  var tok=qs.get('i')?decodeInvite(qs.get('i')):null;
+  var para=(tok&&tok.para)||(qs.get('para')||'').trim();
+  var pases=tok?tok.pases:parseInt(qs.get('pases'),10);if(isNaN(pases)||pases<1||pases>20)pases=1;
+  var menores=tok?tok.menores:parseInt(qs.get('menores'),10);if(isNaN(menores)||menores<0||menores>20)menores=0;
+  function total(){return pases+menores}
+  var usar=total();
+  function $(id){return document.getElementById(id)}
+  var hi=$('rv2Hi'),note=$('rv2Note'),numEl=$('rv2PasesNum'),menBox=$('rv2MenoresBox'),menEl=$('rv2MenoresNum');
+  var yes=$('rv2Yes'),no=$('rv2No'),fields=$('rv2Fields');
+  var cont=$('rv2Cont'),contNota=$('rv2ContNota'),contRow=$('rv2ContRow'),usarEl=$('rv2Usar'),menos=$('rv2Menos'),mas=$('rv2Mas'),pie=$('rv2ContPie');
+  var msgEl=$('celMensaje'),send=$('rv2Btn'),sendT=$('rv2BtnText'),fb=$('rv2Fb');
+  var bandeja=$('rv2Bandeja'),gracias=$('rv2Gracias'),gT=$('rv2GTitle'),gS=$('rv2GSub'),edit=$('rv2Editar');
+  if(!yes||!send)return;
+  var estado=null,savedNames=[];
+  function setFb(t,c){fb.textContent=t||'';fb.className='rv2-fb'+(c?' '+c:'')}
+  function paint(){
+    numEl.textContent=pases;
+    if(menores>0){menBox.style.display='';menEl.textContent=menores}else menBox.style.display='none';
+    note.textContent=total()===1?'Hemos reservado un lugar para ti.':'Hemos reservado '+total()+' lugares en tu honor.';
+    if(para){hi.textContent=para;hi.style.display=''}
   }
-  /* Primero todos los adultos, después todos los menores */
+  function pintaContador(){
+    var t=total(),c=frozen||cerrada;
+    usarEl.textContent=usar;
+    contNota.textContent=t===1?'Tienes 1 pase reservado.':'Tienes '+t+' pases reservados. Confirma el nombre y número de pases que vayas a ocupar.';
+    contRow.style.display=t>1?'':'none';pie.style.display=t>1?'':'none';
+    pie.textContent=usar>=t?'Usarás todos tus pases':usar+' de '+t+' pases';
+    menos.disabled=c||usar<=1;mas.disabled=c||usar>=t;
+  }
   function buildFields(){
-    fields.innerHTML = ''; var k = 0;
-    for (var a = 1; a <= pases; a++, k++)
-      fields.appendChild(campo(a === 1 ? 'Tu nombre completo' : 'Acompañante ' + (a - 1), 'Nombre y apellido', savedNames[k]));
-    if (menores > 0){
-      var s = document.createElement('p'); s.className = 'rv2-sub'; s.textContent = menores === 1 ? 'Menor' : 'Menores'; fields.appendChild(s);
-      for (var m = 1; m <= menores; m++, k++)
-        fields.appendChild(campo(menores === 1 ? 'Nombre del menor' : 'Nombre del menor ' + m, 'Nombre y apellido del menor', savedNames[k]));
+    [].forEach.call(fields.querySelectorAll('input'),function(inp,i){savedNames[i]=inp.value});
+    fields.innerHTML='';
+    for(var i=0;i<usar;i++){
+      var w=document.createElement('div');w.className='rv2-field';
+      var inp=document.createElement('input');inp.type='text';inp.className='rsvp-name-input';
+      inp.placeholder=usar===1?'Tu nombre completo':'Nombre completo del invitado '+(i+1);
+      inp.setAttribute('aria-label',inp.placeholder);
+      inp.autocomplete='off';inp.maxLength=60;inp.disabled=frozen||cerrada;
+      inp.value=savedNames[i]||'';
+      inp.addEventListener('input',function(){this.classList.remove('falta')});
+      w.appendChild(inp);fields.appendChild(w);
     }
   }
-  function select(v){
-    estado = v; yes.classList.toggle('on', v === 'confirmado'); no.classList.toggle('on', v === 'declino');
-    if (v === 'confirmado'){ buildFields(); fields.style.display = ''; }
-    else { fields.innerHTML = ''; fields.style.display = 'none'; }
-    setFb('', '');
+  function selectRsvp(v){
+    estado=v;yes.classList.toggle('on',v==='confirmado');no.classList.toggle('on',v==='declino');
+    if(v==='confirmado'){cont.style.display='';pintaContador();buildFields();fields.style.display=''}
+    else{cont.style.display='none';fields.style.display='none'}
   }
-  yes.addEventListener('click', function(){ if (!frozen) select('confirmado'); });
-  no.addEventListener('click', function(){ if (!frozen) select('declino'); });
-
-  /* Bandeja se cierra al confirmar y queda la tarjeta de gracias */
-  function mostrarGracias(est, nombres){
-    if (est === 'confirmado'){
-      gTitle.textContent = '¡Gracias por confirmar!';
-      gSub.textContent = 'Los novios han sido notificados.' + (nombres.length ? ' ' + (nombres.length === 1 ? 'Te esperamos, ' + nombres[0] + '.' : 'Confirmamos ' + nombres.length + ' lugares: ' + nombres.join(', ') + '.') : '');
-    } else {
-      gTitle.textContent = 'Gracias por avisarnos.';
-      gSub.textContent = 'Los novios han sido notificados. Te vamos a extrañar.';
+  menos.addEventListener('click',function(){if(frozen||cerrada||usar<=1)return;usar--;pintaContador();buildFields();setFb('')});
+  mas.addEventListener('click',function(){if(frozen||cerrada||usar>=total())return;usar++;pintaContador();buildFields();setFb('')});
+  yes.addEventListener('click',function(){if(!frozen&&!cerrada){selectRsvp('confirmado');setFb('')}});
+  no.addEventListener('click',function(){if(!frozen&&!cerrada){selectRsvp('declino');setFb('')}});
+  function mostrarGracias(est,nombres){
+    if(est==='confirmado'){
+      gT.textContent='¡Gracias por confirmar!';
+      gS.textContent=nombres.length===1?'Te esperamos, '+nombres[0]+'.':'Confirmamos '+nombres.length+' lugares: '+nombres.join(', ')+'.';
+    }else{
+      gT.textContent='Gracias por avisarnos';
+      gS.textContent='Lamentamos que no puedas acompañarnos. Te vamos a extrañar.';
+      if(window.CelQR)CelQR.ocultar();
     }
-    bandeja.style.display = 'none'; gracias.style.display = '';
+    bandeja.style.display='none';gracias.style.display='';edit.disabled=frozen||cerrada;setFb('');
   }
-  editar.addEventListener('click', function(){ if (frozen) return; gracias.style.display = 'none'; bandeja.style.display = ''; setFb('', ''); });
-
+  edit.addEventListener('click',function(){if(frozen||cerrada)return;gracias.style.display='none';bandeja.style.display='';setFb('')});
   function confetti(){
-    if (RM || !Element.prototype.animate) return;
-    var cols = ['#9a5560', '#6e3640', '#b76e79', '#e9b7bd', '#F7E7CE'];
-    for (var i = 0; i < 60; i++){
-      var c = document.createElement('i'); c.className = 'rv2-confetti';
-      c.style.left = Math.random() * 100 + 'vw'; c.style.background = cols[i % cols.length];
+    if(RM||!Element.prototype.animate)return;
+    var cols=['#9a5560','#6e3640','#b76e79','#e9b7bd','#F7E7CE'];
+    for(var i=0;i<60;i++){
+      var c=document.createElement('i');c.className='rv2-confetti';
+      c.style.left=Math.random()*100+'vw';c.style.background=cols[i%cols.length];
       document.body.appendChild(c);
-      c.animate([{ transform: 'translateY(0) rotate(0)', opacity: 1 }, { transform: 'translateY(' + (innerHeight + 40) + 'px) translateX(' + (Math.random() * 120 - 60) + 'px) rotate(' + (Math.random() * 720) + 'deg)', opacity: .8 }],
-        { duration: 2200 + Math.random() * 1600, delay: Math.random() * 400, easing: 'cubic-bezier(.2,.6,.4,1)' }).onfinish = (function(el){ return function(){ el.remove(); }; })(c);
+      c.animate([{transform:'translateY(0) rotate(0)',opacity:1},{transform:'translateY('+(innerHeight+40)+'px) translateX('+(Math.random()*120-60)+'px) rotate('+(Math.random()*720)+'deg)',opacity:.8}],
+        {duration:2200+Math.random()*1600,delay:Math.random()*400,easing:'cubic-bezier(.2,.6,.4,1)'}).onfinish=(function(el){return function(){el.remove()}})(c);
     }
   }
-
-  if (frozen){
-    yes.disabled = no.disabled = btn.disabled = editar.disabled = true;
-    btnText.textContent = 'Confirmaciones cerradas';
-    setFb('La fecha límite para confirmar ya pasó.', 'err');
+  function congelar(msg){
+    yes.disabled=no.disabled=send.disabled=edit.disabled=menos.disabled=mas.disabled=true;
+    if(msgEl)msgEl.disabled=true;
+    [].forEach.call(fields.querySelectorAll('input'),function(i){i.disabled=true});
+    sendT.textContent='Confirmaciones cerradas';
+    setFb(msg||'La fecha límite para confirmar ya pasó.','err');
   }
-
-  /* Si ya respondió antes: mostrar su respuesta con la bandeja cerrada */
-  if (para){
-    fetch(API + '?nombre=' + encodeURIComponent(para) + '&url_boda=' + encodeURIComponent(URL_BODA))
-      .then(function(r){ return r.json(); })
-      .then(function(d){
-        var inv = d && d.invitado; if (!inv) return;
-        if (inv.estado === 'confirmado' || inv.estado === 'declino'){
-          savedNames = inv.nombres_confirmados || [];
-          select(inv.estado); btnText.textContent = 'Actualizar respuesta';
-          mostrarGracias(inv.estado, savedNames);
+  function anular(msg){cerrada=true;$('rv2Pases').style.display='none';congelar(msg);sendT.textContent='Confirmar asistencia'}
+  paint();
+  if(!para){
+    anular('Abre el enlace personalizado que te enviaron para confirmar tu asistencia.');
+  }else{
+    yes.disabled=no.disabled=send.disabled=true;
+    fetch(API+'?nombre='+encodeURIComponent(para)+'&url_boda='+encodeURIComponent(URL_BODA))
+      .then(function(r){return r.json()})
+      .then(function(resp){
+        var boda=resp&&resp.boda;
+        if(boda&&boda.fecha_limite_rsvp){DEADLINE=new Date(boda.fecha_limite_rsvp);frozen=Date.now()>DEADLINE.getTime()}
+        var d=resp&&resp.invitado;
+        if(!d){anular('No encontramos tu invitación. Pide a los novios que te envíen tu enlace de nuevo.');return}
+        if(d.nombre){para=String(d.nombre)}
+        if(typeof d.pases==='number'&&d.pases>0&&d.pases<=20)pases=d.pases;
+        menores=Math.max(0,Math.min(20,d.pases_menores||0));
+        usar=total();paint();
+        if(msgEl&&d.mensaje)msgEl.value=d.mensaje;
+        yes.disabled=no.disabled=send.disabled=false;
+        if(d.estado==='confirmado'||d.estado==='declino'){
+          savedNames=(d.nombres_confirmados||[]).slice();
+          if(d.estado==='confirmado')usar=Math.max(1,Math.min(total(),savedNames.length||total()));
+          selectRsvp(d.estado);sendT.textContent='Actualizar respuesta';
+          mostrarGracias(d.estado,d.estado==='confirmado'?savedNames:[]);
+          if(d.estado==='confirmado'&&window.CelQR){var qrs=(resp&&resp.qrs)||[];CelQR.pintar(qrs,!qrs.length&&!(boda&&boda.qrs_generados_en))}
         }
-      }).catch(function(){});
-  }
-
-  btn.addEventListener('click', function(){
-    if (frozen) return;
-    if (!estado){ setFb('Selecciona si asistirás o no.', 'err'); yes.focus(); return; }
-    var inputs = fields.querySelectorAll('.rsvp-name-input'), nombres = [];
-    if (estado === 'confirmado'){
-      inputs.forEach(function(i){ var v = i.value.trim(); if (v) nombres.push(v); });
-      if (!nombres.length){ setFb('Escribe al menos un nombre para confirmar.', 'err'); if (inputs[0]) inputs[0].focus(); return; }
-    }
-    var prevText = btnText.textContent;
-    btn.disabled = true; btnText.textContent = 'Enviando…'; setFb('', '');
-    fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ nombre: para || 'Invitado', estado: estado, pases_confirmados: estado === 'confirmado' ? nombres.length : 0, nombres_confirmados: nombres, url_boda: URL_BODA }) })
-      .then(function(r){ return r.json().then(function(d){ return { ok: r.ok, d: d }; }, function(){ return { ok: false, d: null }; }); })
-      .then(function(res){
-        btn.disabled = false;
-        if (!res.ok || !res.d || !res.d.ok){
-          btnText.textContent = prevText;
-          setFb((res.d && res.d.error) ? 'No pudimos registrar tu respuesta: ' + res.d.error : 'No pudimos registrar tu respuesta. Intenta de nuevo.', 'err');
-          return;
-        }
-        savedNames = nombres; btnText.textContent = 'Actualizar respuesta';
-        setFb(estado === 'confirmado' ? '¡Gracias por confirmar! Los novios han sido notificados.' : 'Gracias por avisarnos. Los novios han sido notificados.', 'ok');
-        mostrarGracias(estado, nombres);
-        if (estado === 'confirmado') confetti();
+        if(frozen)congelar();
       })
-      .catch(function(){ btn.disabled = false; btnText.textContent = prevText; setFb('Sin conexión. Revisa tu internet e intenta de nuevo.', 'err'); });
+      .catch(function(){yes.disabled=no.disabled=send.disabled=false;if(frozen)congelar()});
+  }
+  send.addEventListener('click',function(){
+    if(frozen||cerrada||!para)return;
+    var nombres=[],est=estado;
+    if(!est){setFb('Elige si asistirás o no.','err');return}
+    if(est==='confirmado'){
+      var ins=fields.querySelectorAll('input'),primero=null;
+      [].forEach.call(ins,function(i){var v=i.value.trim();if(v)nombres.push(v)});
+      if(nombres.length<usar){
+        var faltan=usar-nombres.length;
+        [].forEach.call(ins,function(i){var vacio=!i.value.trim();i.classList.toggle('falta',vacio);if(vacio&&!primero)primero=i});
+        setFb(usar===1?'Escribe tu nombre completo.':'Elegiste '+usar+' pases pero escribiste '+nombres.length+(nombres.length===1?' nombre':' nombres')+'. Escribe '+(faltan===1?'el nombre que falta':'los '+faltan+' nombres que faltan')+' o baja el contador a los pases que vas a ocupar.','err');
+        if(primero)primero.focus();
+        return;
+      }
+    }
+    send.disabled=true;setFb('Enviando…');
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({nombre:para,url_boda:URL_BODA,estado:est,pases_confirmados:est==='confirmado'?nombres.length:0,
+        nombres_confirmados:est==='confirmado'?nombres:[],mensaje:msgEl?(msgEl.value.trim()||null):undefined})})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(d){return{ok:r.ok,d:d}})})
+      .then(function(res){
+        send.disabled=false;
+        var err=res.d&&res.d.error;
+        if(err==='rsvp_cerrado'){frozen=true;congelar();return}
+        if(err==='invitacion_no_disponible'){anular('Esta invitación ya no está activa. Pide a los novios que te envíen un enlace nuevo.');return}
+        if(!res.ok||!res.d||res.d.ok===false){setFb('No pudimos registrar tu respuesta. Intenta de nuevo.','err');return}
+        savedNames=nombres;sendT.textContent='Actualizar respuesta';setFb('');
+        mostrarGracias(est,nombres);
+        if(est==='confirmado'){if(window.CelQR)CelQR.pintar(res.d.qrs||[],res.d.qrs_pendientes);confetti()}
+      })
+      .catch(function(){send.disabled=false;setFb('Sin conexión. Intenta de nuevo.','err')});
   });
 }
 
@@ -1960,6 +2108,85 @@ document.addEventListener('DOMContentLoaded',()=>{
   ['pointerdown','touchend','click','keydown'].forEach(function(ev){
     document.addEventListener(ev,onGesture,{capture:true,passive:true});
   });
+})();
+</script>
+<script>window.ELY_LIMITE={"url": "https://boda-mark-anthony-gutierrez-y-maria-luisa-padilla.vercel.app", "base": "2027-01-29", "tz": "America/Tijuana", "viejas": [["viernes 29 de enero de 2027", "{dia} {d} de {mes} de {a}"]]};</script>
+<script>
+/* ELYSIUM FECHA LÍMITE v1 — todos los textos de la fecha límite siguen la fecha
+   del panel Celestial: si la amplían desde el panel, la invitación la muestra sola.
+   Config en window.ELY_LIMITE = { url, base:'YYYY-MM-DD', tz, viejas:[[texto, plantilla], ...] } */
+(function(){
+  var C = window.ELY_LIMITE; if (!C || !window.fetch) return;
+  var ES_M = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  var ES_MC = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  var ES_D = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  var EN_M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var EN_MC = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var EN_D = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function partes(t){
+    var o = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: C.tz || 'America/Mexico_City', year: 'numeric', month: 'numeric', day: 'numeric', weekday: 'short' })
+      .formatToParts(new Date(t)).forEach(function(p){ o[p.type] = p.value; });
+    return { d: +o.day, m: +o.month - 1, a: +o.year, w: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday) };
+  }
+  function th(n){ var v = n % 100; return n + ((v > 10 && v < 14) ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th')); }
+  function fmt(tpl, p){
+    var k = { d: p.d, dd: (p.d < 10 ? '0' : '') + p.d, m1: p.m + 1, mm: (p.m < 9 ? '0' : '') + (p.m + 1), mes: ES_M[p.m], Mes: ES_M[p.m].charAt(0).toUpperCase() + ES_M[p.m].slice(1), mesc: ES_MC[p.m],
+              a: p.a, dia: ES_D[p.w], month: EN_M[p.m], mon: EN_MC[p.m], weekday: EN_D[p.w], th: th(p.d) };
+    return tpl.replace(/\{(\w+)\}/g, function(_, x){ return k[x] != null ? k[x] : _; });
+  }
+  function esc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  var reglas = [];
+  function aplicar(txt){
+    if (!txt || txt.length < 4) return txt;
+    for (var i = 0; i < reglas.length; i++){
+      var r = reglas[i];
+      txt = txt.replace(r.re, function(_, pre, hit){
+        var out = r.nuevo;
+        if (hit === hit.toUpperCase() && hit !== hit.toLowerCase()) out = out.toUpperCase();
+        else if (hit.charAt(0) !== hit.charAt(0).toLowerCase()) out = out.charAt(0).toUpperCase() + out.slice(1);
+        return pre + out;
+      });
+    }
+    return txt;
+  }
+  var ATTR = /^(data-|title$|aria-label$|alt$|placeholder$|content$)/;
+  function enElemento(el){
+    for (var i = 0; i < el.attributes.length; i++){
+      var at = el.attributes[i];
+      if (ATTR.test(at.name)){ var x = aplicar(at.value); if (x !== at.value) el.setAttribute(at.name, x); }
+    }
+  }
+  function recorrer(root){
+    if (root.nodeType === 3){ var v = aplicar(root.nodeValue); if (v !== root.nodeValue) root.nodeValue = v; return; }
+    if (root.nodeType !== 1) return;
+    if (/^(SCRIPT|STYLE)$/.test(root.tagName)) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())){ var y = aplicar(n.nodeValue); if (y !== n.nodeValue) n.nodeValue = y; }
+    enElemento(root);
+    var els = root.querySelectorAll('*');
+    for (var j = 0; j < els.length; j++) enElemento(els[j]);
+  }
+  fetch('https://panel-invitados-qr.vercel.app/api/confirmar?solo_boda=1&url_boda=' + encodeURIComponent(C.url))
+    .then(function(r){ return r.json(); })
+    .then(function(j){
+      var iso = j && j.boda && j.boda.fecha_limite_rsvp; if (!iso) return;
+      var p = partes(iso), b = C.base ? C.base.split('-') : null;
+      if (b && +b[0] === p.a && +b[1] === p.m + 1 && +b[2] === p.d) return;   // misma fecha: nada que cambiar
+      (C.viejas || []).forEach(function(v){
+        reglas.push({ re: new RegExp('(^|[^0-9A-Za-zÀ-ÿ])(' + esc(v[0]) + ')(?![0-9A-Za-zÀ-ÿ])', 'gi'), nuevo: fmt(v[1], p) });
+      });
+      recorrer(document.head); recorrer(document.body);
+      /* Textos que se pintan después (cambio de idioma, RSVP, etc.) */
+      new MutationObserver(function(ms){
+        ms.forEach(function(m){
+          if (m.type === 'characterData') recorrer(m.target);
+          else if (m.type === 'attributes') enElemento(m.target);
+          else m.addedNodes.forEach(recorrer);
+        });
+      }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['data-en', 'data-es', 'data-en-html', 'title', 'aria-label', 'placeholder'] });
+    })
+    .catch(function(){});
 })();
 </script>
 </body>

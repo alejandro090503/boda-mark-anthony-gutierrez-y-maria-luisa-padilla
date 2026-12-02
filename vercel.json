@@ -8,7 +8,7 @@
   "redirects": [
     {
       "source": "/album",
-      "destination": "https://panel-invitados.vercel.app/subir/mark-anthony-gutierrez-y-maria-luisa-padilla",
+      "destination": "https://panel-invitados-qr.vercel.app/subir/boda-mark-anthony-gutierrez-y-maria-luisa-padilla",
       "permanent": false
     }
   ]
